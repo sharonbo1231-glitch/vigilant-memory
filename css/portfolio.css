@@ -1,0 +1,16 @@
+
+.portfolio-section {
+    margin-top: 80px; 
+ }
+
+ .custom-trans-card {
+ background-color: rgba(255, 255, 255, 0.75) !important;
+ backdrop-filter: blur(6px);
+-webkit-backdrop-filter: blur(6px);
+border: 1px solid rgba(255, 255, 255, 0.4) !important;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.custom-trans-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 15px rgba(0,0,0,0.1) !important;
+}

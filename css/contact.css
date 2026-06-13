@@ -1,0 +1,14 @@
+
+.custom-trans-card {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);  
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+.custom-trans-card .form-control {
+    background-color: rgba(255, 255, 255, 0.6); 
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.custom-trans-card .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.9);
+}
